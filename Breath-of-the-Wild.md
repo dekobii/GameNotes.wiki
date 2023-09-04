@@ -4,9 +4,9 @@ Default is in master mode for strategies, but most should work for normal mode t
 
 **General Strategies**
 
-Smash-n-Grab - Running into an enemy camp, taking any valuable loot, and warping away can allow you to gear up with minimal risk. Clever approach from the air and/or using bombs and sneak attacks to weaken the encampment can make this easier.
+* Smash-n-Grab - Running into an enemy camp, taking any valuable loot, and warping away can allow you to gear up with minimal risk. Clever approach from the air and/or using bombs and sneak attacks to weaken the encampment can make this easier.
 
-Hunting Land animals and birds as you go will accumulate a large stockpile of meat. This can be cooked into meat skewers (5 of any kind of meat) and sold for a generous income throughout the game. Doing this from the beginning as you explore the world can nearly or completely eliminate the need for additional money gathering. At max level, the snowy plains north of Hebra Tower have moose and rhinos which provide lots of meat for maximum profits.
+* Hunting Land animals and birds as you go will accumulate a large stockpile of meat. This can be cooked into meat skewers (5 of any kind of meat) and sold for a generous income throughout the game. Doing this from the beginning as you explore the world can nearly or completely eliminate the need for additional money gathering. At max level, the snowy plains north of Hebra Tower have moose and rhinos which provide lots of meat for maximum profits.
 
 
 
