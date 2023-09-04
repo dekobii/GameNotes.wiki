@@ -18,7 +18,7 @@ Default is in master mode for strategies, but most should work for normal mode t
 
 **Respawning Weapons**
 
-Atop Forest Tower is a Royal Claymore - Climb up on the Skull.
+* Atop Forest Tower is a Royal Claymore - Climb up on the Skull.
 
-From Faron Tower, flying southeast you can land on a sleeping hinox, taking a royal bow and royal broadsword before warping away without ever waking it.
+* From Faron Tower, flying southeast you can land on a sleeping hinox, taking a royal bow and royal broadsword before warping away without ever waking it.
 
