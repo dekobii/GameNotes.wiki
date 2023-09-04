@@ -8,4 +8,4 @@ Default is in master mode for strategies, but most should work for normal mode t
 
 * Accessing Akkala Tower is easiest from the mountains North of Zora's domain. There are flying Guardians and strong Moblins and Bokoblins guarding the tower. To leap over the malice surrounding the base of the tower, look for a broken arch you can climb on top of then glide over to a climbable portion of the tower. It will take about 2 wheels of stamina to climb from this point, so bring food if you don't have extra stamina unlocked.
 
-Respawning Weapons
+**Respawning Weapons**
