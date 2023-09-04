@@ -4,5 +4,5 @@ You'll wake up in the shrine of resurrection. Familiarize yourself with movement
 
 Head toward the man, gathering a tree branch or 2 and any mushrooms you find along the way. If you go into stealth mode, you may be able to gather some lizards or beetles from trees on the way. The man will yell at you if you take his apple, but there is no consequence, and he provides a bit of lore.  
 
-
+After he is done talking, you can head down the hill. A bokoblin will jump at you from the right, avoid or defeat it. 
 
